@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ortaya Karışık Studios | @ortayakarışıkTRA</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        darkBg: '#0f0f11',
+                        cardSurface: '#18181b',
+                        ytRed: '#ff0033',
+                        ytRedHover: '#d9002b',
+                        accentGold: '#f59e0b',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #0f0f11;
+            color: #f4f4f5;
+        }
+        /* Yumuşak parıltı efektleri */
+        .hero-glow {
+            background: radial-gradient(circle at 50% 0%, rgba(255, 0, 51, 0.18) 0%, rgba(245, 158, 11, 0.08) 35%, rgba(15, 15, 17, 0) 70%);
+        }
+        .video-card:hover .play-btn {
+            transform: scale(1.12);
+            background-color: #ff0033;
+        }
+        .filter-btn.active {
+            background-color: #ff0033;
+            color: #ffffff;
+            border-color: #ff0033;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-ytRed selection:text-white overflow-x-hidden">
+
+    <!-- Üst Menü (Navbar) -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-darkBg/85 backdrop-blur-md border-b border-zinc-800/80">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-20">
+                <!-- Logo -->
+                <a href="#ana-sayfa" class="flex items-center gap-2.5 group">
+                    <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-br from-ytRed to-accentGold flex items-center justify-center shadow-lg shadow-ytRed/20 group-hover:scale-105 transition-transform">
+                        <svg class="w-5 h-5 text-white fill-current" viewBox="0 0 24 24">
+                            <path d="M8 5v14l11-7z"/>
+                        </svg>
+                    </div>
+                    <span class="font-extrabold text-base sm:text-lg tracking-tight text-white">
+                        Ortaya Karışık <span class="text-ytRed">Studios</span>
+                    </span>
+                </a>
+
+                <!-- Masaüstü Menü Bağlantıları -->
+                <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-zinc-300">
+                    <a href="#ana-sayfa" class="hover:text-white transition-colors">Ana Sayfa</a>
+                    <a href="#videolar" class="hover:text-white transition-colors">Videolar</a>
+                    <a href="#hakkimizda" class="hover:text-white transition-colors">Hakkımızda</a>
+                    <a href="#fikir-oner" class="hover:text-white transition-colors">Fikir Öner</a>
+                </nav>
+
+                <!-- Abone Ol Butonu -->
+                <div class="flex items-center gap-3">
+                    <a href="https://www.youtube.com/channel/UC2CqHLQs5dcz06JqKgEXR1w?sub_confirmation=1" target="_blank" rel="noopener noreferrer"
+                       class="inline-flex items-center gap-2 bg-ytRed hover:bg-ytRedHover text-white font-semibold text-xs sm:text-sm px-4 sm:px-5 py-2.5 rounded-full shadow-lg shadow-ytRed/25 transition-all hover:scale-105 active:scale-95">
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                            <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                        </svg>
+                        <span>Abone Ol</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Bölümü -->
+    <section id="ana-sayfa" class="relative pt-32 pb-20 sm:pt-40 sm:pb-28 hero-glow">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center">
+            <!-- Handle Rozeti -->
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-cardSurface border border-zinc-800 text-zinc-300 text-xs sm:text-sm font-medium mb-6 shadow-sm">
+                <span class="w-2 h-2 rounded-full bg-ytRed animate-pulse"></span>
+                <span>@ortayakarışıkTRA</span>
+            </div>
+
+            <!-- Ana Başlık -->
+            <h1 class="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight text-white mb-6 leading-tight">
+                Ortaya Karışık <br class="hidden sm:block">
+                <span class="bg-gradient-to-r from-ytRed via-orange-500 to-accentGold bg-clip-text text-transparent">
+                    Studios
+                </span>
+            </h1>
+
+            <!-- Kısa Açıklama -->
+            <p class="text-base sm:text-xl text-zinc-400 max-w-2xl mx-auto mb-10 leading-relaxed">
+                Futboldan tarihe, sürpriz anlardan eğlenceli Shorts içeriklerine kadar aradığın her şey tek bir kanalda!
+            </p>
+
+            <!-- Butonlar -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="https://www.youtube.com/channel/UC2CqHLQs5dcz06JqKgEXR1w" target="_blank" rel="noopener noreferrer"
+                   class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-ytRed hover:bg-ytRedHover text-white font-bold px-8 py-4 rounded-2xl shadow-xl shadow-ytRed/25 transition-all hover:-translate-y-0.5">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                        <path d="M8 5v14l11-7z"/>
+                    </svg>
+                    <span>YouTube'da İzle</span>
+                </a>
+                <a href="#videolar"
+                   class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-cardSurface hover:bg-zinc-800 border border-zinc-700/80 text-white font-semibold px-8 py-4 rounded-2xl transition-all hover:-translate-y-0.5">
+                    <span>Videoları Keşfet</span>
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Videolar / Shorts Vitrini -->
+    <section id="videolar" class="py-16 sm:py-24 border-t border-zinc-800/60">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Başlık ve Filtreler -->
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+                <div>
+                    <span class="text-ytRed font-bold text-xs uppercase tracking-widest mb-2 block">Shorts Vitrini</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">Öne Çıkan İçerikler</h2>
+                </div>
+
+                <!-- Kategori Filtre Butonları -->
+                <div class="flex flex-wrap items-center gap-2" id="filter-container">
+                    <button type="button" data-filter="all" class="filter-btn active px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-zinc-700 bg-cardSurface text-zinc-300 transition-all hover:text-white">
+                        Tümü
+                    </button>
+                    <button type="button" data-filter="Futbol & Spor" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-zinc-700 bg-cardSurface text-zinc-300 transition-all hover:text-white">
+                        Futbol & Spor
+                    </button>
+                    <button type="button" data-filter="Tarih & Strateji" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-zinc-700 bg-cardSurface text-zinc-300 transition-all hover:text-white">
+                        Tarih & Strateji
+                    </button>
+                </div>
+            </div>
+
+            <!-- Video Kartları Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8" id="videos-grid">
+                
+                <!-- Video 1: Tarih & Strateji -->
+                <article class="video-card group bg-cardSurface border border-zinc-800 rounded-3xl overflow-hidden transition-all duration-300 hover:border-zinc-600 hover:-translate-y-1 flex flex-col" data-category="Tarih & Strateji">
+                    <a href="https://www.youtube.com/shorts/X1aYffzF1dA" target="_blank" rel="noopener noreferrer" class="relative block aspect-[9/12] sm:aspect-[4/5] bg-gradient-to-br from-amber-950 via-zinc-900 to-zinc-950 overflow-hidden">
+                        <!-- Arka Plan Görsel Efekti -->
+                        <div class="absolute inset-0 opacity-20 bg-[radial-gradient(#f59e0b_1px,transparent_1px)] [background-size:16px_16px]"></div>
+                        <div class="absolute top-4 left-4">
+                            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-black/60 backdrop-blur-md border border-amber-500/40 text-amber-400 text-xs font-bold">
+                                <span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>
+                                Shorts
+                            </span>
+                        </div>
+                        <div class="absolute inset-0 flex flex-col items-center justify-center p-6 text-center">
+                            <div class="play-btn w-16 h-16 rounded-full bg-white/15 backdrop-blur-md border border-white/25 flex items-center justify-center transition-all duration-300 shadow-2xl mb-4">
+                                <svg class="w-7 h-7 text-white fill-current ml-1" viewBox="0 0 24 24">
+                                    <path d="M8 5v14l11-7z"/>
+                                </svg>
+                            </div>
+                            <span class="text-xs font-semibold text-amber-300/90 uppercase tracking-wider">⚔️ Tarih & Strateji</span>
+                        </div>
+                    </a>
+                    <div class="p-6 flex flex-col flex-grow justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 text-xs text-zinc-400 mb-3">
+                                <span class="px-2.5 py-1 rounded-lg bg-amber-500/10 text-amber-400 font-semibold">Tarih & Strateji</span>
+                                <span>Aralık 2026</span>
+                            </div>
+                            <h3 class="text-lg font-bold text-white leading-snug mb-4 group-hover:text-amber-400 transition-colors">
+                                Tüm Avrupa Birleşti Ama Tek Bir Hamle Yetti!
+                            </h3>
+                        </div>
+                        <a href="https://www.youtube.com/shorts/X1aYffzF1dA" target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center justify-center gap-2 w-full py-3 rounded-xl bg-zinc-800/90 hover:bg-ytRed text-white text-sm font-semibold transition-colors">
+                            <span>YouTube'da İzle</span>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Video 2: Futbol & Spor -->
+                <article class="video-card group bg-cardSurface border border-zinc-800 rounded-3xl overflow-hidden transition-all duration-300 hover:border-zinc-600 hover:-translate-y-1 flex flex-col" data-category="Futbol & Spor">
+                    <a href="https://www.youtube.com/shorts/X6j_ZXW5cFo" target="_blank" rel="noopener noreferrer" class="relative block aspect-[9/12] sm:aspect-[4/5] bg-gradient-to-br from-rose-950 via-zinc-900 to-zinc-950 overflow-hidden">
+                        <!-- Arka Plan Görsel Efekti -->
+                        <div class="absolute inset-0 opacity-20 bg-[radial-gradient(#ff0033_1px,transparent_1px)] [background-size:16px_16px]"></div>
+                        <div class="absolute top-4 left-4">
+                            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-black/60 backdrop-blur-md border border-ytRed/40 text-rose-400 text-xs font-bold">
+                                <span class="w-1.5 h-1.5 rounded-full bg-ytRed"></span>
+                                Shorts
+                            </span>
+                        </div>
+                        <div class="absolute inset-0 flex flex-col items-center justify-center p-6 text-center">
+                            <div class="play-btn w-16 h-16 rounded-full bg-white/15 backdrop-blur-md border border-white/25 flex items-center justify-center transition-all duration-300 shadow-2xl mb-4">
+                                <svg class="w-7 h-7 text-white fill-current ml-1" viewBox="0 0 24 24">
+                                    <path d="M8 5v14l11-7z"/>
+                                </svg>
+                            </div>
+                            <span class="text-xs font-semibold text-rose-300/90 uppercase tracking-wider">⚽ Futbol & Spor</span>
+                        </div>
+                    </a>
+                    <div class="p-6 flex flex-col flex-grow justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 text-xs text-zinc-400 mb-3">
+                                <span class="px-2.5 py-1 rounded-lg bg-ytRed/10 text-rose-400 font-semibold">Futbol & Spor</span>
+                                <span>Ekim 2026</span>
+                            </div>
+                            <h3 class="text-lg font-bold text-white leading-snug mb-4 group-hover:text-rose-400 transition-colors">
+                                The Real Goat⚽
+                            </h3>
+                        </div>
+                        <a href="https://www.youtube.com/shorts/X6j_ZXW5cFo" target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center justify-center gap-2 w-full py-3 rounded-xl bg-zinc-800/90 hover:bg-ytRed text-white text-sm font-semibold transition-colors">
+                            <span>YouTube'da İzle</span>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Kart 3: Yeni İçerikler Yolda -->
+                <article class="bg-cardSurface/60 border border-dashed border-zinc-700 rounded-3xl p-8 flex flex-col items-center justify-center text-center min-h-[360px]" data-category="coming-soon">
+                    <div class="w-16 h-16 rounded-2xl bg-zinc-800/80 border border-zinc-700 flex items-center justify-center mb-5 text-accentGold">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Yeni İçerikler Yolda</h3>
+                    <p class="text-sm text-zinc-400 mb-6 max-w-xs leading-relaxed">
+                        Yeni futbol anları, tarih kesitleri ve sürpriz Shorts videoları çok yakında yayında!
+                    </p>
+                    <a href="https://www.youtube.com/channel/UC2CqHLQs5dcz06JqKgEXR1w?sub_confirmation=1" target="_blank" rel="noopener noreferrer"
+                       class="text-sm font-semibold text-ytRed hover:text-orange-400 transition-colors inline-flex items-center gap-1">
+                        <span>Bildirimleri Aç</span>
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Hakkımızda Bölümü -->
+    <section id="hakkimizda" class="py-16 sm:py-24 bg-zinc-900/40 border-t border-zinc-800/60">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-accentGold font-bold text-xs uppercase tracking-widest mb-2 block">Biz Kimiz?</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight mb-4">Tek Kanal, Sınırsız İçerik</h2>
+                <p class="text-zinc-400 text-sm sm:text-base leading-relaxed">
+                    Ortaya Karışık Studios; spor, tarih, eğlence ve gündemden özenle seçilmiş kısa ve akıcı videolarla her zevke hitap eden bir YouTube topluluğudur.
+                </p>
+            </div>
+
+            <!-- 3'lü Özellik Kartı -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+                <!-- Kart 1 -->
+                <div class="bg-cardSurface border border-zinc-800 rounded-3xl p-8 hover:border-zinc-600 transition-colors">
+                    <div class="w-12 h-12 rounded-2xl bg-ytRed/10 text-ytRed flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Hızlı & Akıcı Shorts</h3>
+                    <p class="text-sm text-zinc-400 leading-relaxed">
+                        Zamanını boşa harcamayan, yüksek tempolu ve ilk saniyesinden itibaren içine çeken dinamik kurgulu kısa videolar.
+                    </p>
+                </div>
+
+                <!-- Kart 2 -->
+                <div class="bg-cardSurface border border-zinc-800 rounded-3xl p-8 hover:border-zinc-600 transition-colors">
+                    <div class="w-12 h-12 rounded-2xl bg-accentGold/10 text-accentGold flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Çeşitli Konular</h3>
+                    <p class="text-sm text-zinc-400 leading-relaxed">
+                        Futbol dünyasından efsane anlar, tarihin kırılma noktaları ve sürpriz içeriklerle tek bir kategoriye sıkışmıyoruz.
+                    </p>
+                </div>
+
+                <!-- Kart 3 -->
+                <div class="bg-cardSurface border border-zinc-800 rounded-3xl p-8 hover:border-zinc-600 transition-colors">
+                    <div class="w-12 h-12 rounded-2xl bg-blue-500/10 text-blue-400 flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Topluluk Odaklı</h3>
+                    <p class="text-sm text-zinc-400 leading-relaxed">
+                        Sıradaki videonun konusunu sen belirle! Yorumlardan ve öneri formundan gelen fikirleri doğrudan içeriğe dönüştürüyoruz.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Fikri Öner Formu -->
+    <section id="fikir-oner" class="py-16 sm:py-24 border-t border-zinc-800/60">
+        <div class="max-w-2xl mx-auto px-4 sm:px-6">
+            <div class="bg-cardSurface border border-zinc-800 rounded-3xl p-6 sm:p-10 shadow-2xl">
+                <div class="text-center mb-8">
+                    <span class="text-ytRed font-bold text-xs uppercase tracking-widest mb-2 block">Katkıda Bulun</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight mb-2">Video Fikri Öner</h2>
+                    <p class="text-sm text-zinc-400">Aklında harika bir Shorts konusu mu var? Bizimle paylaş!</p>
+                </div>
+
+                <form id="idea-form" class="space-y-5">
+                    <div>
+                        <label for="userName" class="block text-sm font-medium text-zinc-300 mb-2">Adın / YouTube Kullanıcı Adın</label>
+                        <input type="text" id="userName" required placeholder="Örn: @Ahmet123"
+                               class="w-full px-4 py-3.5 rounded-xl bg-darkBg border border-zinc-700 text-white placeholder-zinc-500 text-sm focus:outline-none focus:border-ytRed focus:ring-1 focus:ring-ytRed transition-colors">
+                    </div>
+
+                    <div>
+                        <label for="category" class="block text-sm font-medium text-zinc-300 mb-2">Konu Kategorisi</label>
+                        <select id="category" required
+                                class="w-full px-4 py-3.5 rounded-xl bg-darkBg border border-zinc-700 text-white text-sm focus:outline-none focus:border-ytRed focus:ring-1 focus:ring-ytRed transition-colors">
+                            <option value="Futbol & Spor">⚽ Futbol & Spor</option>
+                            <option value="Tarih & Strateji">⚔️ Tarih & Strateji</option>
+                            <option value="Eğlence & Gündem">🎬 Eğlence & Gündem</option>
+                            <option value="Sürpriz / Diğer">✨ Sürpriz / Diğer</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="ideaText" class="block text-sm font-medium text-zinc-300 mb-2">Video Fikrin</label>
+                        <textarea id="ideaText" rows="4" required placeholder="Örn: Şampiyonlar Ligi tarihindeki en hızlı 3 gol..."
+                                  class="w-full px-4 py-3.5 rounded-xl bg-darkBg border border-zinc-700 text-white placeholder-zinc-500 text-sm focus:outline-none focus:border-ytRed focus:ring-1 focus:ring-ytRed transition-colors resize-none"></textarea>
+                    </div>
+
+                    <button type="submit"
+                            class="w-full py-4 rounded-xl bg-ytRed hover:bg-ytRedHover text-white font-bold text-sm shadow-lg shadow-ytRed/20 transition-all hover:scale-[1.01] active:scale-[0.99]">
+                        Fikrimi Gönder
+                    </button>
+                </form>
+
+                <!-- Onay Mesajı Kutusu (Başlangıçta Gizli) -->
+                <div id="form-success" class="hidden mt-6 p-4 rounded-2xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-sm text-center font-medium">
+                    🎉 Harika! Video fikrin başarıyla alındı. Katkın için teşekkürler!
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Alt Bilgi (Footer) -->
+    <footer class="py-10 border-t border-zinc-800/80 bg-darkBg">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-zinc-500">
+            <p class="text-center sm:text-left font-medium">
+                © 2026 <span class="text-zinc-300">@ortayakarışıkTRA</span> • <span class="text-zinc-300">Ortaya Karışık Studios</span>. Tüm hakları saklıdır.
+            </p>
+            <a href="https://www.youtube.com/channel/UC2CqHLQs5dcz06JqKgEXR1w" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-2 text-zinc-400 hover:text-ytRed transition-colors font-semibold">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                    <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                </svg>
+                <span>YouTube Kanalı</span>
+            </a>
+        </div>
+    </footer>
+
+    <!-- Etkileşim JavaScript Kodları -->
+    <script>
+        // Kategori Filtreleme Mantığı
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const videoCards = document.querySelectorAll('#videos-grid article');
+
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Aktif buton sınıfını güncelle
+                filterButtons.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filterValue = btn.getAttribute('data-filter');
+
+                videoCards.forEach(card => {
+                    const cardCategory = card.getAttribute('data-category');
+                    if (filterValue === 'all' || cardCategory === filterValue || cardCategory === 'coming-soon') {
+                        card.style.display = 'flex';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Video Fikri Öner Formu Gönderimi
+        const ideaForm = document.getElementById('idea-form');
+        const formSuccess = document.getElementById('form-success');
+
+        ideaForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            // Formu temizle ve onay mesajını göster
+            ideaForm.reset();
+            formSuccess.classList.remove('hidden');
+
+            // 5 saniye sonra mesajı gizle
+            setTimeout(() => {
+                formSuccess.classList.add('hidden');
+            }, 5000);
+        });
+    </script>
+</body>
+</html>
